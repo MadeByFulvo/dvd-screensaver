@@ -23,7 +23,13 @@ impl Stats {
         }
     }
 
-    pub fn update(&mut self, wall: bool, floor: bool) {
+    pub fn update(
+        &mut self,
+        wall: bool,
+        floor: bool,
+        options: &crate::config::StatsOptions,
+        background: Color,
+    ) {
         let previous = self.time as u64;
 
         self.time += get_frame_time() as f64;
@@ -37,8 +43,12 @@ impl Stats {
         }
 
         // save every second and on every hit
-        if self.time as u64 != previous || wall || floor {
+        if options.save && (self.time as u64 != previous || wall || floor) {
             self.save();
+        }
+
+        if !options.visible {
+            return;
         }
 
         // format the timer
@@ -56,7 +66,12 @@ impl Stats {
         let size = measure_text(&text, None, 22, 1.0);
         let x = (screen_width() - size.width) / 2.0;
 
-        draw_rectangle(x - 12.0, 8.0, size.width + 24.0, 32.0, BLACK);
-        draw_text(&text, x, 31.0, 22.0, LIGHTGRAY);
+        draw_rectangle(x - 12.0, 8.0, size.width + 24.0, 32.0, background);
+        let ink = if background.r + 2.0 * background.g + background.b > 2.0 {
+            BLACK
+        } else {
+            LIGHTGRAY
+        };
+        draw_text(&text, x, 31.0, 22.0, ink);
     }
 }
