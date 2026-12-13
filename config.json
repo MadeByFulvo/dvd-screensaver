@@ -9,8 +9,8 @@
         "path": "dvd.png",
         "width": 150,
         "height": 90,
-        "speed_x": 70000.0,
-        "speed_y": 70000.0
+        "speed_x": 2.0,
+        "speed_y": 2.0
     },
     "stats": {
         "visible": true,
