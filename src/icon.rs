@@ -1,8 +1,8 @@
-use macroquad::miniquad::conf::Icon;
 use image::{RgbaImage, imageops};
+use macroquad::miniquad::conf::Icon;
 
-pub fn load() -> Icon {
-    let logo = image::open("dvd.png").unwrap();
+pub fn load(path: &str) -> Option<Icon> {
+    let logo = image::open(path).ok()?;
 
     let resize = |size| {
         let resized = logo.thumbnail(size, size).to_rgba8();
@@ -16,9 +16,9 @@ pub fn load() -> Icon {
         canvas.into_raw()
     };
 
-    Icon {
+    Some(Icon {
         small: resize(16).try_into().unwrap(),
         medium: resize(32).try_into().unwrap(),
         big: resize(64).try_into().unwrap(),
-    }
+    })
 }
