@@ -1,0 +1,30 @@
+{
+    "window": {
+        "width": 800,
+        "height": 600,
+        "fullscreen": false,
+        "resizable": false
+    },
+    "logo": {
+        "path": "dvd.png",
+        "width": 150,
+        "height": 90,
+        "speed_x": 2.0,
+        "speed_y": 2.0
+    },
+    "stats": {
+        "visible": true,
+        "save": true
+    },
+    "appearance": {
+        "background": "#000000",
+        "colors": [
+            "#FFFFFF",
+            "#FF0000",
+            "#00FF00",
+            "#0000FF",
+            "#FFFF00",
+            "#FF00FF"
+        ]
+    }
+}
