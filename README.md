@@ -2,6 +2,8 @@
   <img src="./dvd-screensaver.gif" width="600">
 </p>
 
+[Download for Windows](https://github.com/MadeByFulvo/dvd-screensaver/releases/latest/download/rust-dvd.zip) or [build from source](#installation).
+
 ### Dependencies
 > [macroquad](https://crates.io/crates/macroquad) for graphics and window management
 > [serde](https://crates.io/crates/serde) for data serialization
