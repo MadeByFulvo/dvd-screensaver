@@ -2,7 +2,7 @@
   <img src="./dvd-screensaver.gif" width="600">
 </p>
 
-[Download for Windows](https://github.com/MadeByFulvo/dvd-screensaver/releases/latest/download/rust-dvd.zip) or [build from source](#installation).
+[Download for Windows](https://github.com/vflvo/dvd-screensaver/releases/latest/download/rust-dvd.zip) or [build from source](#installation).
 
 ### Dependencies
 > [macroquad](https://crates.io/crates/macroquad) for graphics and window management
@@ -14,7 +14,7 @@
 > Make sure you have [Rust](https://rustup.rs/) installed.
 
 ```bash
-git clone https://github.com/MadeByFulvo/dvd-screensaver.git
+git clone https://github.com/vflvo/dvd-screensaver.git
 cd dvd-screensaver
 cargo run --release
 ```
